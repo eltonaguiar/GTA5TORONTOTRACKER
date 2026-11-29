@@ -6,13 +6,13 @@ In-stock check for **Xbox Series X / S** and **PlayStation 5** for **downtown To
 - **Unverified** rows = retailer blocks automated browsers → a human must confirm (link/phone given).
 - All times **EST**. This file is auto-updated by `.github/workflows/stock-monitor.yml`.
 
-_Last auto-check (Canada Computers): **2026-11-29 04:06 EST**._
+_Last auto-check (Canada Computers): **2026-11-29 04:33 EST**._
 
 ## ✅ IN STOCK NOW — auto-checked this run
 
-_0 in-stock listing(s) shown; **11 out-of-stock listing(s) hidden** (we only list consoles you can actually buy). Checked 2026-11-29 04:06 EST._
+_0 in-stock listing(s) shown; **11 out-of-stock listing(s) hidden** (we only list consoles you can actually buy). Checked 2026-11-29 04:33 EST._
 
-_Fetched **2026-11-29 04:06 EST** from first-party JSON APIs: Best Buy `ecomm-api` and Staples product-page JSON-LD and Walmart category/search `__NEXT_DATA__`. `sellerId: bbyca` = Best Buy's own stock, not a marketplace reseller._
+_Fetched **2026-11-29 04:33 EST** from first-party JSON APIs: Best Buy `ecomm-api` and Staples product-page JSON-LD and Walmart category/search `__NEXT_DATA__`. `sellerId: bbyca` = Best Buy's own stock, not a marketplace reseller._
 
 | Console | Price | Status | Where | Link | Checked (EST) |
 |---|---|---|---|---|---|
