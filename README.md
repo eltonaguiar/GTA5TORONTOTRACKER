@@ -6,23 +6,23 @@ In-stock check for **Xbox Series X / S** and **PlayStation 5** for **downtown To
 - **Unverified** rows = retailer blocks automated browsers → a human must confirm (link/phone given).
 - All times **EST**. This file is auto-updated by `.github/workflows/stock-monitor.yml`.
 
-_Last auto-check (Canada Computers): **2026-11-30 14:05 EST**._
+_Last auto-check (Canada Computers): **2026-11-30 14:33 EST**._
 
 ## ✅ IN STOCK NOW — auto-checked this run
 
-_7 in-stock listing(s) shown; **16 out-of-stock listing(s) hidden** (we only list consoles you can actually buy). Checked 2026-11-30 14:05 EST._
+_7 in-stock listing(s) shown; **15 out-of-stock listing(s) hidden** (we only list consoles you can actually buy). Checked 2026-11-30 14:33 EST._
 
-_Fetched **2026-11-30 14:05 EST** from first-party JSON APIs: Best Buy `ecomm-api` and Staples product-page JSON-LD and Walmart category/search `__NEXT_DATA__`. `sellerId: bbyca` = Best Buy's own stock, not a marketplace reseller._
+_Fetched **2026-11-30 14:33 EST** from first-party JSON APIs: Best Buy `ecomm-api` and Staples product-page JSON-LD and Walmart category/search `__NEXT_DATA__`. `sellerId: bbyca` = Best Buy's own stock, not a marketplace reseller._
 
 | Console | Price | Status | Where | Link | Checked (EST) |
 |---|---|---|---|---|---|
-| Microsoft Xbox Series S Console - 512GB (Renewed) - Windows/Mac | $1,098.58 | ✅ InStock | Walmart Canada (marketplace: Urban Inspirations SFP) | https://www.walmart.ca/en/ip/Microsoft-Xbox-Series-S-Console-512GB-Renewed-Windows-Mac/165DIPJEQ5Y9?classType=REGULAR | 2026-11-30 14:05 EST |
-| XBOX Series X - Gaming Console - 1TB SSD - Includes XBOX Wireless Controller - 4K Gaming - 120FPS - Carbon Bla | $1,679.96 | ✅ InStock | Walmart Canada (marketplace: AlwaysTech) | https://www.walmart.ca/en/ip/XBOX-Series-X-Gaming-Console-1TB-SSD-Includes-XBOX-Wireless-Controller-4K-Gaming-120FPS-Carbon-Black/3LBO3CT61QZD?classType=REGULAR&athbdg=L1200 | 2026-11-30 14:05 EST |
-| Xbox Series X - 1TB SSD - Carbon Black (with Disk) | $1,679.96 | ✅ InStock | Walmart Canada (marketplace: AlwaysTech) | https://www.walmart.ca/en/ip/Xbox-Series-X-1TB-SSD-Carbon-Black-with-Disk/6000201786333?classType=REGULAR&athbdg=L1102 | 2026-11-30 14:05 EST |
-| XBOX Series X - All Digital Gaming Console - 1TB SSD - Includes XBOX Wireless Controller - 4K Gaming - 120FPS  | $1,699.99 | ✅ InStock | Walmart Canada (marketplace: stricklands distribution inc.) | https://www.walmart.ca/en/ip/XBOX-Series-X-All-Digital-Gaming-Console-1TB-SSD-Includes-XBOX-Wireless-Controller-4K-Gaming-120FPS-Robot-White/3IU2NZDVOYRL?classType=REGULAR&athbdg=L1800 | 2026-11-30 14:05 EST |
-| Sony - PlayStation 5 (PS5) Disc Console Slim - White (Refurbished) | $1,899.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) — refurbished | https://www.walmart.ca/en/ip/Sony-PlayStation-5-PS5-Disc-Console-Slim-White-Refurbished/5Y925C8NIFHG?classType=REGULAR | 2026-11-30 14:05 EST |
-| Xbox Series X – 1TB Digital Edition (no disk) | $1,899.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) | https://www.walmart.ca/en/ip/Xbox-Series-X-1TB-Digital-Edition-no-disk/6000207132321?classType=REGULAR | 2026-11-30 14:05 EST |
-| Restored Xbox Series X All Digital 1TB Console Disc-Free Gaming, 4K UHD, HDR, Wi-Fi 6E, Ultra-Fast SSD (Robot  | $1,899.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) | https://www.walmart.ca/en/ip/Restored-Xbox-Series-X-All-Digital-1TB-Console-Disc-Free-Gaming-4K-UHD-HDR-Wi-Fi-6E-Ultra-Fast-SSD-Robot-White-Open-Box/4565V7ZCQD76?classType=REGULAR | 2026-11-30 14:05 EST |
+| Microsoft Xbox Series S Console - 512GB (Renewed) - Windows/Mac | $1,098.58 | ✅ InStock | Walmart Canada (marketplace: Urban Inspirations SFP) | https://www.walmart.ca/en/ip/Microsoft-Xbox-Series-S-Console-512GB-Renewed-Windows-Mac/165DIPJEQ5Y9?classType=REGULAR | 2026-11-30 14:33 EST |
+| XBOX Series X - Gaming Console - 1TB SSD - Includes XBOX Wireless Controller - 4K Gaming - 120FPS - Carbon Bla | $1,679.96 | ✅ InStock | Walmart Canada (marketplace: AlwaysTech) | https://www.walmart.ca/en/ip/XBOX-Series-X-Gaming-Console-1TB-SSD-Includes-XBOX-Wireless-Controller-4K-Gaming-120FPS-Carbon-Black/3LBO3CT61QZD?classType=REGULAR&athbdg=L1200 | 2026-11-30 14:33 EST |
+| Xbox Series X - 1TB SSD - Carbon Black (with Disk) | $1,679.96 | ✅ InStock | Walmart Canada (marketplace: AlwaysTech) | https://www.walmart.ca/en/ip/Xbox-Series-X-1TB-SSD-Carbon-Black-with-Disk/6000201786333?classType=REGULAR&athbdg=L1102 | 2026-11-30 14:33 EST |
+| XBOX Series X - All Digital Gaming Console - 1TB SSD - Includes XBOX Wireless Controller - 4K Gaming - 120FPS  | $1,699.99 | ✅ InStock | Walmart Canada (marketplace: stricklands distribution inc.) | https://www.walmart.ca/en/ip/XBOX-Series-X-All-Digital-Gaming-Console-1TB-SSD-Includes-XBOX-Wireless-Controller-4K-Gaming-120FPS-Robot-White/3IU2NZDVOYRL?classType=REGULAR&athbdg=L1800 | 2026-11-30 14:33 EST |
+| Sony - PlayStation 5 (PS5) Disc Console Slim - White (Refurbished) | $1,899.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) — refurbished | https://www.walmart.ca/en/ip/Sony-PlayStation-5-PS5-Disc-Console-Slim-White-Refurbished/5Y925C8NIFHG?classType=REGULAR | 2026-11-30 14:33 EST |
+| Xbox Series X – 1TB Digital Edition (no disk) | $1,899.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) | https://www.walmart.ca/en/ip/Xbox-Series-X-1TB-Digital-Edition-no-disk/6000207132321?classType=REGULAR | 2026-11-30 14:33 EST |
+| Restored Xbox Series X All Digital 1TB Console Disc-Free Gaming, 4K UHD, HDR, Wi-Fi 6E, Ultra-Fast SSD (Robot  | $1,899.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) | https://www.walmart.ca/en/ip/Restored-Xbox-Series-X-All-Digital-1TB-Console-Disc-Free-Gaming-4K-UHD-HDR-Wi-Fi-6E-Ultra-Fast-SSD-Robot-White-Open-Box/4565V7ZCQD76?classType=REGULAR | 2026-11-30 14:33 EST |
 
 ## AVAILABLE NOW — user-reported, API-confirmed this run
 
@@ -35,7 +35,6 @@ _None: the user-reported PS5 listings are currently **SoldOutOnline** in the Bes
 | Xbox Series X 1TB | $1,299.50 | ✅ In Stock | Amazon.ca — FREE delivery Nov 26–27 | https://www.amazon.ca/dp/B0BMXVWSD6 | 2026-11-20 16:20 |
 | Xbox Series S 512GB | $649.96 | ✅ In stock (Add to Cart) | Amazon.ca — delivery Sat Dec 5 | https://www.amazon.ca/dp/B0FLL9VRL5 | 2026-11-20 16:20 |
 | PS5 Digital Edition (Slim) | $1,099.99 | ✅ "Only 4 left in stock" | Amazon.ca — delivery Nov 26–27 | https://www.amazon.ca/dp/B0CL7NKBBL | 2026-11-20 16:20 |
-| PS5 Slim Digital 825GB | — | ✅ In store | Canada Computers — North York Lawrence: 2 | GTA: North York Lawrence:2 | https://www.canadacomputers.com/en/playstation/247955/sony-playstation-5-slim-console-digital-edition-1000039669-1000049898.html | 2026-11-30 14:05 EST |
 
 **How to read it:** a Canada Computers row turns ✅ the moment the store page shows an online or in-store quantity > 0. Toronto Downtown = 312 Yonge St; GTA stores (Markham, etc.) count too.
 
