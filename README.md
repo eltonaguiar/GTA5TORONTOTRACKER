@@ -6,17 +6,22 @@ In-stock check for **Xbox Series X / S** and **PlayStation 5** for **downtown To
 - **Unverified** rows = retailer blocks automated browsers → a human must confirm (link/phone given).
 - All times **EST**. This file is auto-updated by `.github/workflows/stock-monitor.yml`.
 
-_Last auto-check (Canada Computers): **2026-12-01 08:08 EST**._
+_Last auto-check (Canada Computers): **2026-12-01 08:39 EST**._
 
 ## ✅ IN STOCK NOW — auto-checked this run
 
-_0 in-stock listing(s) shown; **11 out-of-stock listing(s) hidden** (we only list consoles you can actually buy). Checked 2026-12-01 08:08 EST._
+_6 in-stock listing(s) shown; **11 out-of-stock listing(s) hidden** (we only list consoles you can actually buy). Checked 2026-12-01 08:39 EST._
 
-_Fetched **2026-12-01 08:08 EST** from first-party JSON APIs: Best Buy `ecomm-api` and Staples product-page JSON-LD and Walmart category/search `__NEXT_DATA__`. `sellerId: bbyca` = Best Buy's own stock, not a marketplace reseller._
+_Fetched **2026-12-01 08:39 EST** from first-party JSON APIs: Best Buy `ecomm-api` and Staples product-page JSON-LD and Walmart category/search `__NEXT_DATA__`. `sellerId: bbyca` = Best Buy's own stock, not a marketplace reseller._
 
 | Console | Price | Status | Where | Link | Checked (EST) |
 |---|---|---|---|---|---|
-| — | — | No in-stock consoles at the auto-checked retailers right now | — | — | — |
+| Microsoft Xbox Series S Console - 512GB (Renewed) - Windows/Mac | $1,098.58 | ✅ InStock | Walmart Canada (marketplace: Urban Inspirations SFP) | https://www.walmart.ca/en/ip/Microsoft-Xbox-Series-S-Console-512GB-Renewed-Windows-Mac/165DIPJEQ5Y9?classType=REGULAR | 2026-12-01 08:39 EST |
+| PlayStation 5 Slim Console + PlayStation 5 DualSense Wireless Controller Starlight Blue - Includes PS5 Console | $1,484.99 | ✅ InStock | Walmart Canada (marketplace: AlwaysTech) | https://www.walmart.ca/en/ip/PlayStation-5-Slim-Console-DualSense-Wireless-Controller-Starlight-Blue-Includes-PS5-16GB-RAM-1TB-SSD-Custom-Integrated-I-O-Up-120fps-120Hz/4ZM1MOQLDU9V?classType=REGULAR | 2026-12-01 08:39 EST |
+| XBOX Series X - All Digital Gaming Console - 1TB SSD - Includes XBOX Wireless Controller - 4K Gaming - 120FPS  | $1,499.96 | ✅ InStock | Walmart Canada (marketplace: AlwaysTech) | https://www.walmart.ca/en/ip/XBOX-Series-X-All-Digital-Gaming-Console-1TB-SSD-Includes-XBOX-Wireless-Controller-4K-Gaming-120FPS-Robot-White/3IU2NZDVOYRL?classType=REGULAR&athbdg=L1102 | 2026-12-01 08:39 EST |
+| Sony - PlayStation 5 (PS5) Disc Console Slim - White (Refurbished) | $1,899.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) — refurbished | https://www.walmart.ca/en/ip/Sony-PlayStation-5-PS5-Disc-Console-Slim-White-Refurbished/5Y925C8NIFHG?classType=REGULAR | 2026-12-01 08:39 EST |
+| Xbox Series X – 1TB Digital Edition (no disk) | $1,899.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) | https://www.walmart.ca/en/ip/Xbox-Series-X-1TB-Digital-Edition-no-disk/6000207132321?classType=REGULAR | 2026-12-01 08:39 EST |
+| Restored Xbox Series X All Digital 1TB Console Disc-Free Gaming, 4K UHD, HDR, Wi-Fi 6E, Ultra-Fast SSD (Robot  | $1,899.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) | https://www.walmart.ca/en/ip/Restored-Xbox-Series-X-All-Digital-1TB-Console-Disc-Free-Gaming-4K-UHD-HDR-Wi-Fi-6E-Ultra-Fast-SSD-Robot-White-Open-Box/4565V7ZCQD76?classType=REGULAR | 2026-12-01 08:39 EST |
 
 ## AVAILABLE NOW — user-reported, API-confirmed this run
 
