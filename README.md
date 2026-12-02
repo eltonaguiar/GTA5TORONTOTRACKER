@@ -6,24 +6,24 @@ In-stock check for **Xbox Series X / S** and **PlayStation 5** for **downtown To
 - **Unverified** rows = retailer blocks automated browsers → a human must confirm (link/phone given).
 - All times **EST**. This file is auto-updated by `.github/workflows/stock-monitor.yml`.
 
-_Last auto-check (Canada Computers): **2026-12-02 13:44 EST**._
+_Last auto-check (Canada Computers): **2026-12-02 14:06 EST**._
 
 ## ✅ IN STOCK NOW — auto-checked this run
 
-_8 in-stock listing(s) shown; **17 out-of-stock listing(s) hidden** (we only list consoles you can actually buy). Checked 2026-12-02 13:44 EST._
+_8 in-stock listing(s) shown; **13 out-of-stock listing(s) hidden** (we only list consoles you can actually buy). Checked 2026-12-02 14:06 EST._
 
-_Fetched **2026-12-02 13:44 EST** from first-party JSON APIs: Best Buy `ecomm-api` and Staples product-page JSON-LD and Walmart category/search `__NEXT_DATA__`. `sellerId: bbyca` = Best Buy's own stock, not a marketplace reseller._
+_Fetched **2026-12-02 14:06 EST** from first-party JSON APIs: Best Buy `ecomm-api` and Staples product-page JSON-LD and Walmart category/search `__NEXT_DATA__`. `sellerId: bbyca` = Best Buy's own stock, not a marketplace reseller._
 
 | Console | Price | Status | Where | Link | Checked (EST) |
 |---|---|---|---|---|---|
-| Refurbished Microsoft RRS-00001 Xbox Series S - White | $1,049.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) — refurbished | https://www.walmart.ca/en/ip/Refurbished-Microsoft-RRS-00001-Xbox-Series-S-White/4HJYHGLCO2D5?classType=REGULAR | 2026-12-02 13:44 EST |
-| XBOX Series S - All Digital Gaming Console - 512GB SSD - Includes XBOX Wireless Controller - 120FPS - Robot Wh | $1,099.99 | ✅ InStock | Walmart Canada (marketplace: stricklands distribution inc.) | https://www.walmart.ca/en/ip/XBOX-Series-S-All-Digital-Gaming-Console-512GB-SSD-Includes-XBOX-Wireless-Controller-120FPS-Robot-White/7IY33NVWJOKP?classType=REGULAR&athbdg=L1800 | 2026-12-02 13:44 EST |
-| XBOX Series X - All Digital Gaming Console - 1TB SSD - Includes XBOX Wireless Controller - 4K Gaming - 120FPS  | $1,499.96 | ✅ InStock | Walmart Canada (marketplace: AlwaysTech) | https://www.walmart.ca/en/ip/XBOX-Series-X-All-Digital-Gaming-Console-1TB-SSD-Includes-XBOX-Wireless-Controller-4K-Gaming-120FPS-Robot-White/3IU2NZDVOYRL?classType=REGULAR&athbdg=L1102 | 2026-12-02 13:44 EST |
-| Xbox Series X - 1TB SSD - Carbon Black (with Disk) | $1,679.96 | ✅ InStock | Walmart Canada (marketplace: AlwaysTech) | https://www.walmart.ca/en/ip/Xbox-Series-X-1TB-SSD-Carbon-Black-with-Disk/6000201786333?classType=REGULAR&athbdg=L1102 | 2026-12-02 13:44 EST |
-| Sony - PlayStation 5 (PS5) Disc Console Slim - White (Refurbished) | $1,899.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) — refurbished | https://www.walmart.ca/en/ip/Sony-PlayStation-5-PS5-Disc-Console-Slim-White-Refurbished/5Y925C8NIFHG?classType=REGULAR | 2026-12-02 13:44 EST |
-| Xbox Series X – 1TB Digital Edition (no disk) | $1,899.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) | https://www.walmart.ca/en/ip/Xbox-Series-X-1TB-Digital-Edition-no-disk/6000207132321?classType=REGULAR | 2026-12-02 13:44 EST |
-| Restored Xbox Series X All Digital 1TB Console Disc-Free Gaming, 4K UHD, HDR, Wi-Fi 6E, Ultra-Fast SSD (Robot  | $1,899.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) | https://www.walmart.ca/en/ip/Restored-Xbox-Series-X-All-Digital-1TB-Console-Disc-Free-Gaming-4K-UHD-HDR-Wi-Fi-6E-Ultra-Fast-SSD-Robot-White-Open-Box/4565V7ZCQD76?classType=REGULAR | 2026-12-02 13:44 EST |
-| Refurbished Microsoft EP2-43335 Xbox Series X 1TB Console | $2,099.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) — refurbished | https://www.walmart.ca/en/ip/Refurbished-Microsoft-EP2-43335-Xbox-Series-X-1TB-Console/38KJPZZZWQU0?classType=REGULAR&athbdg=L1800 | 2026-12-02 13:44 EST |
+| Refurbished Microsoft RRS-00001 Xbox Series S - White | $1,049.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) — refurbished | https://www.walmart.ca/en/ip/Refurbished-Microsoft-RRS-00001-Xbox-Series-S-White/4HJYHGLCO2D5?classType=REGULAR | 2026-12-02 14:06 EST |
+| XBOX Series S - All Digital Gaming Console - 512GB SSD - Includes XBOX Wireless Controller - 120FPS - Robot Wh | $1,099.99 | ✅ InStock | Walmart Canada (marketplace: stricklands distribution inc.) | https://www.walmart.ca/en/ip/XBOX-Series-S-All-Digital-Gaming-Console-512GB-SSD-Includes-XBOX-Wireless-Controller-120FPS-Robot-White/7IY33NVWJOKP?classType=REGULAR&athbdg=L1800 | 2026-12-02 14:06 EST |
+| XBOX Series X - All Digital Gaming Console - 1TB SSD - Includes XBOX Wireless Controller - 4K Gaming - 120FPS  | $1,499.96 | ✅ InStock | Walmart Canada (marketplace: AlwaysTech) | https://www.walmart.ca/en/ip/XBOX-Series-X-All-Digital-Gaming-Console-1TB-SSD-Includes-XBOX-Wireless-Controller-4K-Gaming-120FPS-Robot-White/3IU2NZDVOYRL?classType=REGULAR&athbdg=L1102 | 2026-12-02 14:06 EST |
+| Xbox Series X - 1TB SSD - Carbon Black (with Disk) | $1,679.96 | ✅ InStock | Walmart Canada (marketplace: AlwaysTech) | https://www.walmart.ca/en/ip/Xbox-Series-X-1TB-SSD-Carbon-Black-with-Disk/6000201786333?classType=REGULAR&athbdg=L1102 | 2026-12-02 14:06 EST |
+| Sony - PlayStation 5 (PS5) Disc Console Slim - White (Refurbished) | $1,899.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) — refurbished | https://www.walmart.ca/en/ip/Sony-PlayStation-5-PS5-Disc-Console-Slim-White-Refurbished/5Y925C8NIFHG?classType=REGULAR | 2026-12-02 14:06 EST |
+| Xbox Series X – 1TB Digital Edition (no disk) | $1,899.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) | https://www.walmart.ca/en/ip/Xbox-Series-X-1TB-Digital-Edition-no-disk/6000207132321?classType=REGULAR | 2026-12-02 14:06 EST |
+| Restored Xbox Series X All Digital 1TB Console Disc-Free Gaming, 4K UHD, HDR, Wi-Fi 6E, Ultra-Fast SSD (Robot  | $1,899.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) | https://www.walmart.ca/en/ip/Restored-Xbox-Series-X-All-Digital-1TB-Console-Disc-Free-Gaming-4K-UHD-HDR-Wi-Fi-6E-Ultra-Fast-SSD-Robot-White-Open-Box/4565V7ZCQD76?classType=REGULAR | 2026-12-02 14:06 EST |
+| Refurbished Microsoft EP2-43335 Xbox Series X 1TB Console | $2,099.00 | ✅ InStock | Walmart Canada (marketplace: BuySmart) — refurbished | https://www.walmart.ca/en/ip/Refurbished-Microsoft-EP2-43335-Xbox-Series-X-1TB-Console/38KJPZZZWQU0?classType=REGULAR&athbdg=L1800 | 2026-12-02 14:06 EST |
 
 ## AVAILABLE NOW — user-reported, API-confirmed this run
 
