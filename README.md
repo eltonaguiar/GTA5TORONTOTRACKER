@@ -1,10 +1,15 @@
 # GTA Toronto Console Tracker
 
+> **STATUS — no longer active.** The automated stock-monitor workflow
+> (`.github/workflows/stock-monitor.yml`) has been **disabled**, so the live tables
+> below are **stale** and will not refresh. You are welcome to **fork** this repo
+> and re-enable / adapt the workflows to run your own tracker.
+
 In-stock check for **Xbox Series X / S** and **PlayStation 5** for **downtown Toronto / GTA** (delivery or pickup near M5G).
 
 - **Verified** rows = read in a real browser (Amazon) or scraped from the product page's embedded stock table (Canada Computers).
 - **Unverified** rows = retailer blocks automated browsers → a human must confirm (link/phone given).
-- All times **EST**. This file is auto-updated by `.github/workflows/stock-monitor.yml`.
+- All times **EST**. This file was auto-updated by `.github/workflows/stock-monitor.yml` (workflow now disabled).
 
 _Last auto-check (Canada Computers): **2026-12-05 06:05 EST**._
 
